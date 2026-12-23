@@ -1,4 +1,4 @@
-<h1 align="center"> 💰 Monthly Expenses Tracker (Flask Web App)</h1>
+<h1 align="center"> 💰 Smart Expenses Tracker (Flask Web App)</h1>
 
 <p align="center">
   A clean, modern web dashboard to track monthly income and expenses — built with Flask and local JSON storage.
@@ -9,16 +9,16 @@
   <img src="https://img.shields.io/badge/python-3.8+-blue?style=flat-square" alt="Python" />
   <img src="https://img.shields.io/badge/flask-3.0+-black?style=flat-square&logo=flask" alt="Flask" />
   <a href="./LICENSE">
-    <img src="https://img.shields.io/github/license/NHasan143/monthly-expenses-tracker?style=flat-square" alt="License" />
+    <img src="https://img.shields.io/github/license/ByteBloom1106/Smart-Expense-Tracker11?style=flat-square" alt="License" />
   </a>
-  <a href="https://github.com/NHasan143/monthly-expenses-tracker/stargazers">
-    <img src="https://img.shields.io/github/stars/NHasan143/monthly-expenses-tracker?style=flat-square" alt="GitHub stars" />
+  <a href="https://github.com/ByteBloom1106/Smart-Expense-Tracker11/stargazers">
+    <img src="https://img.shields.io/github/stars/ByteBloom1106/Smart-Expense-Tracker11?style=flat-square" alt="GitHub stars" />
   </a>
-  <a href="https://github.com/NHasan143/monthly-expenses-tracker/network/members">
-    <img src="https://img.shields.io/github/forks/NHasan143/monthly-expenses-tracker?style=flat-square" alt="GitHub forks" />
+  <a href="https://github.com/ByteBloom1106/Smart-Expense-Tracker11/network/members">
+    <img src="https://img.shields.io/github/forks/ByteBloom1106/Smart-Expense-Tracker11?style=flat-square" alt="GitHub forks" />
   </a>
-  <a href="https://github.com/NHasan143/monthly-expenses-tracker/issues">
-    <img src="https://img.shields.io/github/issues/NHasan143/monthly-expenses-tracker?style=flat-square" alt="GitHub issues" />
+  <a href="https://github.com/ByteBloom1106/Smart-Expense-Tracker11/issues">
+    <img src="https://img.shields.io/github/issues/ByteBloom1106/Smart-Expense-Tracker11?style=flat-square" alt="GitHub issues" />
   </a>
 </p>
 

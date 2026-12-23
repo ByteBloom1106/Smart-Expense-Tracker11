@@ -1,0 +1,31 @@
+Monthly Expenses Tracker - Setup & Run Commands (Windows PowerShell)
+=========================================================================
+
+1. Check Python and pip installation:
+   python --version
+   pip --version
+
+2. Navigate to the project directory:
+   Set-Location "C:\Projects\Smart-Expense-Tracker"
+
+3. Create a Python virtual environment (.venv):
+   python -m venv .venv
+
+4. Upgrade pip inside the virtual environment:
+   .\.venv\Scripts\python.exe -m pip install --upgrade pip
+
+5. Install all essential dependencies from requirements.txt:
+   .\.venv\Scripts\pip.exe install -r requirements.txt
+
+   (Installs: flask, flask-login, flask-sqlalchemy, flask-bcrypt,
+    psycopg2-binary, gunicorn, flask-mail, python-dotenv, and their
+    dependencies such as sqlalchemy, bcrypt, jinja2, werkzeug, etc.)
+
+6. Verify the Flask application initializes properly:
+   .\.venv\Scripts\python.exe -c "from dotenv import load_dotenv; load_dotenv(); from app import create_app; app = create_app(); print('App initialized successfully')"
+
+7. Run the application:
+   .\.venv\Scripts\python.exe run.py
+
+8. Open in browser:
+   http://127.0.0.1:5001

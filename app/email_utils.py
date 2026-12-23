@@ -77,7 +77,7 @@ def _base_html(header_subtitle, body_content):
         "<p style='margin:0;font-size:12px;color:#8b949e;'>"
         "© SMART EXPENSE TRACKER - Created with ❤️ by "
         "<a href='https://github.com/NHasan143'"
-        " style='color:#3bdf91;text-decoration:none;'>Naymul Hasan</a>"
+        " style='color:#3bdf91;text-decoration:none;'>Ramya</a>"
         "</p></td></tr>"
         "</table></td></tr></table>"
         "</body></html>"

@@ -176,7 +176,3 @@ Licensed under the MIT License. See [LICENSE](./LICENSE).
 
 ---
 
-## 👤 Author
-
-**Naymul Hasan**
-GitHub: https://github.com/NHasan143
